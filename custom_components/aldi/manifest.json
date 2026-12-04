@@ -1,6 +1,9 @@
 {
   "domain": "aldi",
   "name": "ALDI/Hofer Weekly Offers",
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
   "codeowners": [
     "@FaserF"
   ],
@@ -8,7 +11,7 @@
   "documentation": "https://github.com/FaserF/ha-aldi",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-aldi/issues",
+  "quality_scale": "platinum",
   "requirements": [],
-  "version": "1.2.1-dev0",
-  "quality_scale": "platinum"
+  "version": "1.2.1-dev0"
 }
