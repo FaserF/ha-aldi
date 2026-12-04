@@ -182,7 +182,7 @@ class AldiDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             if "last_success" in cache:
                 try:
                     self._last_success = dt_util.parse_datetime(cache["last_success"])
-                except (ValueError, TypeError):
+                except ValueError, TypeError:
                     self._last_success = None
             if "sued_current_url" in cache:
                 self.sued_current_url = cache["sued_current_url"]
