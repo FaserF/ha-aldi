@@ -15,7 +15,11 @@ import aiohttp
 from homeassistant import config_entries
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import storage
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
+from homeassistant.helpers.update_coordinator import (
+    DataUpdateCoordinator,
+    UpdateFailed,
+    UpdateFailedUnreachable,
+)
 from homeassistant.util import dt as dt_util
 
 from .const import (
@@ -259,7 +263,7 @@ class AldiDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Any]]):
                 err,
                 backoff_mins,
             )
-            raise UpdateFailed(f"Connection error: {err}") from err
+            raise UpdateFailedUnreachable(f"Connection error: {err}") from err
 
     async def _async_update_data(self) -> dict[str, Any]:
         """Fetch and parse new data from ALDI."""
