@@ -22,6 +22,7 @@ from .const import (
     REGION_SUED,
 )
 from .coordinator import AldiDataUpdateCoordinator
+from .ha_sentinel_discovery import async_register_with_ha_sentinel
 
 _LOGGER = logging.getLogger(__name__)
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
@@ -172,6 +173,11 @@ async def async_setup_entry(
             )
 
     _LOGGER.debug("Finished setting up ALDI entry: %s", entry.entry_id)
+    entry.async_create_background_task(
+        hass,
+        async_register_with_ha_sentinel(hass, entry),
+        f"{entry.domain}_ha_sentinel_discovery",
+    )
     return True
 
 
