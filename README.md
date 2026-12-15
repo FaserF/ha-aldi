@@ -3,7 +3,7 @@
   <p><strong>A secure, robust Home Assistant integration that fetches weekly offers, discounts, and upcoming flyers from ALDI & HOFER directly from official digital brochure APIs.</strong></p>
 
 <!-- ha-marketplace:exclude-start -->
-  [![Home Assistant Marketplace](https://img.shields.io/badge/Home_Assistant-Marketplace-41BDF5.svg?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io)
+  [![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/Home_Assistant-Marketplace-41BDF5.svg?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-aldi/latest/aldi.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-aldi/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-aldi?style=for-the-badge)](https://github.com/FaserF/ha-aldi/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-aldi?style=for-the-badge)](LICENSE)
@@ -20,6 +20,7 @@
 | [🛠️ Options](#-options-flow) | [❌ Unsupported Stores](#-unsupported-stores-aldi-us--trader-joes) | [🧑‍💻 Development](#-development) | [📄 License](#-license) |
 
 ### Why use this integration?
+
 Instead of brittle web scraping, this integration uses ALDI's and HOFER's official leaflet backend structures (Publitas for ALDI SÜD, iPaper/Next.js-API for ALDI NORD, AEM/Nuxt for international countries) to fetch high-fidelity weekly offers as structured data.
 
 ---
@@ -113,12 +114,12 @@ It groups all sensors under a single branded device entity per country, and impl
 | **Home Assistant Green & Official Hardware** | Recommended hardware foundation for local Home Assistant integrations | [Official Device Page →](https://fabiseitz.de/go/ha-hardware) |
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Local Zigbee2MQTT, ZHA & Matter-over-Thread wireless mesh | [Official Device Page →](https://fabiseitz.de/go/ha-zigbee) |
 
-
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### Home Assistant Marketplace (Recommended)
+### Home Assistant Marketplace (fka HACS) (Recommended)
 
 This integration is available via the official Home Assistant **Marketplace** (HA 2026.11+) or as a custom repository.
 
@@ -137,6 +138,7 @@ This integration is available via the official Home Assistant **Marketplace** (H
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
@@ -166,7 +168,9 @@ You can customise integration settings at any time:
    - **Product Filters**: Add keywords to monitor specific products (e.g. `Kaffee`, `Butter`, `Milch`, `Brot`).
 
 ### 🔍 Product Filter Sensors
+
 When product filter keywords are configured in the Options Flow, the integration automatically creates dedicated filter sensor entities (`sensor.aldi_<region>_filter_<keyword>`):
+
 - **State**: Displays the best offer price found or `Nicht im Angebot` if no match exists.
 - **Attributes**: Includes `on_sale` (boolean), `match_count`, `best_price`, `base_price`, `product_title`, `category`, `valid_until`, `picture_link`, and the list of all matching items (`matches`).
 - **Dynamic Cleanup**: Removing a keyword from the options automatically cleans up its sensor entity from the entity registry.
@@ -176,10 +180,10 @@ When product filter keywords are configured in the Options Flow, the integration
 The community has built dedicated cards to display Aldi discounts beautifully in your dashboard.
 
 ### Custom Discounts Card
+
 A dedicated Lovelace card maintained by the community:
 
 [![Discounts Card](https://img.shields.io/badge/Lovelace-%20Discounts%20Card-brightgreen?style=for-the-badge&logo=home-assistant)](https://github.com/schblondie/discounts-card)
-
 
 ---
 
@@ -189,10 +193,12 @@ A dedicated Lovelace card maintained by the community:
 > **Primary Maintainer Scope**: The core focus and primary maintenance of this repository is for **ALDI EU (Germany, Austria, Switzerland, Hungary, Italy, Slovenia)**. Support for ALDI US is provided on a best-effort basis for the international community.
 
 ### Technical Architecture Comparison:
+
 - **ALDI EU (DE, AT, CH, HU, IT, SI)**: European ALDI & HOFER entities rely on Publitas digital flipbook APIs, Next.js embedded data, and Adobe Experience Manager (AEM) EMEA endpoints (`publish.prod.emea.cms.aldi.cx`). Offers are organized weekly by calendar week (`KW`).
 - **ALDI US**: ALDI US operates on an Instacart Storefront Pro infrastructure. Offers are location- and ZIP-dependent, extracted from server-side rendered state (`DocumentCache`).
 
 ### Unsupported: Trader Joe's
+
 Although owned by ALDI Nord's owner family, **Trader Joe's** operates independently and uses an "Everyday Low Prices" model. They **do not publish weekly sales or discounts** and do not offer coupons or circular ads.
 
 ---
@@ -200,20 +206,26 @@ Although owned by ALDI Nord's owner family, **Trader Joe's** operates independen
 ## 🧑‍💻 Development
 
 ### Ruff Linter
+
 Ensure formatting and import order matches:
+
 ```bash
 ruff check . --fix
 ruff format .
 ```
 
 ### Type Checking
+
 Ensure all files pass strict type checking:
+
 ```bash
 mypy .
 ```
 
 ### Testing
+
 To run the automated test suite:
+
 ```bash
 pytest
 ```
