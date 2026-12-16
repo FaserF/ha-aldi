@@ -15,6 +15,7 @@ from homeassistant.helpers.selector import (
     selector,
 )
 
+from .config_flow_base import BaseConfigFlow, BaseOptionsFlow
 from .const import (
     CONF_COUNTRY,
     CONF_PRODUCT_FILTERS,
@@ -40,7 +41,7 @@ from .const import (
 _LOGGER = logging.getLogger(__name__)
 
 
-class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
+class AldiConfigFlow(BaseConfigFlow, domain=DOMAIN):
     """Handle a config flow for ALDI weekly offers."""
 
     VERSION = 1
@@ -80,7 +81,7 @@ class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 REGION_BOTH: "ALDI SÜD & NORD Offers",
             }
             title = title_map.get(region, f"{region_label} Offers")
-            return self.async_create_entry(
+            return await self.async_finish_with_privacy(
                 title=title,
                 data={CONF_COUNTRY: COUNTRY_DE, CONF_REGION: region},
             )
@@ -115,7 +116,7 @@ class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             }
             title = title_map.get(self._country, "ALDI Offers")
 
-            return self.async_create_entry(
+            return await self.async_finish_with_privacy(
                 title=title,
                 data={
                     CONF_COUNTRY: self._country,
@@ -179,7 +180,7 @@ class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 self._abort_if_unique_id_configured()
 
                 title = f"ALDI US ({zip_code}) Offers"
-                return self.async_create_entry(
+                return await self.async_finish_with_privacy(
                     title=title,
                     data={
                         CONF_COUNTRY: COUNTRY_US,
@@ -218,7 +219,7 @@ class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             }
             title = title_map.get(region, "ALDI Offers")
 
-            return self.async_create_entry(
+            return await self.async_finish_with_privacy(
                 title=title,
                 data={
                     CONF_COUNTRY: COUNTRY_DE,
@@ -257,7 +258,7 @@ class AldiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         return AldiOptionsFlowHandler(config_entry)
 
 
-class AldiOptionsFlowHandler(config_entries.OptionsFlow):
+class AldiOptionsFlowHandler(BaseOptionsFlow):
     """Handle options flow for ALDI weekly offers."""
 
     def __init__(self, config_entry: config_entries.ConfigEntry) -> None:

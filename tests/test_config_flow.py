@@ -58,6 +58,10 @@ async def test_flow_user_setup_germany(hass: HomeAssistant) -> None:
         result["flow_id"],
         {CONF_REGION: REGION_SUED},
     )
+    if result.get("step_id") == "privacy":
+        result = await hass.config_entries.flow.async_configure(
+            result["flow_id"], {"privacy_accepted": True}
+        )
     assert result["type"] == "create_entry"
     assert result["title"] == "ALDI SÜD Offers"
     assert result["data"] == {CONF_COUNTRY: COUNTRY_DE, CONF_REGION: REGION_SUED}
@@ -76,6 +80,10 @@ async def test_flow_user_setup_austria(hass: HomeAssistant) -> None:
         result["flow_id"],
         {CONF_COUNTRY: COUNTRY_AT},
     )
+    if result.get("step_id") == "privacy":
+        result = await hass.config_entries.flow.async_configure(
+            result["flow_id"], {"privacy_accepted": True}
+        )
     assert result["type"] == "create_entry"
     assert result["title"] == "HOFER Österreich Offers"
     assert result["data"] == {CONF_COUNTRY: COUNTRY_AT, CONF_REGION: COUNTRY_AT}
@@ -151,6 +159,10 @@ async def test_flow_user_setup_other_countries(hass: HomeAssistant) -> None:
             result["flow_id"],
             {CONF_COUNTRY: country},
         )
+        if result.get("step_id") == "privacy":
+            result = await hass.config_entries.flow.async_configure(
+                result["flow_id"], {"privacy_accepted": True}
+            )
         assert result["type"] == "create_entry"
         assert result["title"] == title
         assert result["data"] == {CONF_COUNTRY: country, CONF_REGION: country}
@@ -177,6 +189,10 @@ async def test_flow_user_setup_us_valid(hass: HomeAssistant) -> None:
         result["flow_id"],
         {CONF_ZIP_CODE: "60174"},
     )
+    if result.get("step_id") == "privacy":
+        result = await hass.config_entries.flow.async_configure(
+            result["flow_id"], {"privacy_accepted": True}
+        )
     assert result["type"] == "create_entry"
     assert result["title"] == "ALDI US (60174) Offers"
     assert result["data"] == {

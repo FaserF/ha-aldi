@@ -23,10 +23,21 @@
       "discovery_confirm": {
         "title": "ALDI-Region gefunden",
         "description": "Basierend auf deinem Home Assistant Standort wurde folgende ALDI-Region erkannt:\n\n**{region_label}**\n\nMöchtest du sie hinzufügen?"
+      },
+      "privacy": {
+        "title": "Datenverarbeitung & Datenschutz",
+        "description": "**{integration_name}** — Transparenz-Übersicht:\n\n- **Verarbeitete Daten:** {data_scope}\n- **Ziel:** {destination}\n- **Aktualisierung:** {frequency}\n- **Lokale Speicherung:** {storage}",
+        "data": {
+          "privacy_accepted": "Ich habe die Datenverarbeitung verstanden und akzeptiere sie"
+        }
       }
     },
     "error": {
-      "invalid_zip": "Bitte geben Sie einen gültigen 5-stelligen US-ZIP-Code ein (z. B. 60174)."
+      "invalid_zip": "Bitte geben Sie einen gültigen 5-stelligen US-ZIP-Code ein (z. B. 60174).",
+      "privacy_required": "Bitte bestätige den Datenschutzhinweis, um fortzufahren.",
+      "cannot_connect": "Verbindung fehlgeschlagen. Bitte Host, Netzwerk oder Dienst prüfen.",
+      "invalid_auth": "Ungültige Zugangsdaten.",
+      "unknown": "Ein unerwarteter Fehler ist aufgetreten."
     },
     "abort": {
       "already_configured": "ALDI/Hofer Wochenangebote sind bereits eingerichtet."

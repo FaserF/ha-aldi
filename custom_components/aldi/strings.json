@@ -23,10 +23,21 @@
       "discovery_confirm": {
         "title": "ALDI region found",
         "description": "Based on your Home Assistant location, the following ALDI region was detected:\n\n**{region_label}**\n\nWould you like to add it?"
+      },
+      "privacy": {
+        "title": "Data Processing & Privacy",
+        "description": "**{integration_name}** — Transparency Summary:\n\n- **Data processed:** {data_scope}\n- **Destination:** {destination}\n- **Update frequency:** {frequency}\n- **Local storage:** {storage}",
+        "data": {
+          "privacy_accepted": "I understand and accept this data processing"
+        }
       }
     },
     "error": {
-      "invalid_zip": "Please enter a valid 5-digit US ZIP code (e.g. 60174)."
+      "invalid_zip": "Please enter a valid 5-digit US ZIP code (e.g. 60174).",
+      "privacy_required": "Please confirm the data processing notice to continue.",
+      "cannot_connect": "Failed to connect. Please check host, network, or service availability.",
+      "invalid_auth": "Invalid authentication credentials.",
+      "unknown": "Unexpected error occurred."
     },
     "abort": {
       "already_configured": "ALDI/Hofer weekly offers are already configured."
