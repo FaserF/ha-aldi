@@ -41,6 +41,9 @@
     },
     "abort": {
       "already_configured": "ALDI/Hofer weekly offers are already configured."
+    },
+    "progress": {
+      "connecting": "Connecting and validating configuration..."
     }
   },
   "options": {

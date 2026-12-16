@@ -41,6 +41,9 @@
     },
     "abort": {
       "already_configured": "ALDI/Hofer Wochenangebote sind bereits eingerichtet."
+    },
+    "progress": {
+      "connecting": "Verbindung wird hergestellt und Konfiguration wird geprüft..."
     }
   },
   "options": {
