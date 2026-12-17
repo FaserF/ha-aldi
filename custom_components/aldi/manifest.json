@@ -16,5 +16,9 @@
   "issue_tracker": "https://github.com/FaserF/ha-aldi/issues",
   "quality_scale": "platinum",
   "requirements": [],
-  "version": "1.2.1-dev0"
+  "version": "1.2.1-dev0",
+  "dependencies": [
+    "http",
+    "panel_custom"
+  ]
 }

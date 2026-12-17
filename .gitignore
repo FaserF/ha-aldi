@@ -67,3 +67,5 @@ custom_components/aldi/certs/
 aldi.apk
 scratch/
 temp_certs/
+node_modules/
+frontend/node_modules/
