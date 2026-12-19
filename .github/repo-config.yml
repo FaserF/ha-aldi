@@ -1,0 +1,44 @@
+type: ha-integration
+ha_integration:
+  domain: aldi
+  categories:
+  - productivity_information.shopping_groceries
+  min_ha_version: 2024.1.0
+profile: full
+openhands:
+  enabled: true
+  auto_triage: true
+  interactive_commands: true
+code_review:
+  enabled: true
+releases:
+  enabled: true
+permissions:
+  allow_collaborators: true
+  public_actions:
+  - review
+  - help
+  restricted_actions:
+  - resolve
+  - autofix
+  - pause
+deprecated: false
+pages:
+  enabled: true
+sponsors:
+  enabled: true
+  github: FaserF
+  paypal: FaserF
+readme:
+  managed: true
+  owner: FaserF
+  repo_name: ha-aldi
+  title: ALDI/Hofer Weekly Offers
+  tagline: Home Assistant custom component to track weekly offers, upcoming deals,
+    and preview flyers from Hofer, ALDI SÜD & ALDI NORD without web scraping.
+  docs_url: https://faserf.github.io/ha-aldi/
+  banner:
+    mode: capsule
+  quick_links: true
+  show_support: true
+  show_agent_commands: true

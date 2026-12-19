@@ -1,15 +1,41 @@
-﻿<div align="center">
-  <h1>ALDI/Hofer Weekly Offers (for Home Assistant) 🛒</h1>
-  <p><strong>A secure, robust Home Assistant integration that fetches weekly offers, discounts, and upcoming flyers from ALDI & HOFER directly from official digital brochure APIs.</strong></p>
+<!-- readme:header-start -->
+<!-- ha-marketplace:exclude-start -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=ALDI/Hofer%20Weekly%20Offers&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Home%20Assistant%20custom%20component%20to%20track%20weekly%20offers%2C%20upcoming%20deals%2C%20and%20preview%20fly...&descAlignY=68&descSize=18" alt="ALDI/Hofer Weekly Offers Banner" width="100%">
+</p>
+<!-- ha-marketplace:exclude-end -->
+
+# ALDI/Hofer Weekly Offers
 
 <!-- ha-marketplace:exclude-start -->
-  [![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/Home_Assistant-Marketplace-41BDF5.svg?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io)
-  [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-aldi/latest/aldi.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-aldi/releases)
-  [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-aldi?style=for-the-badge)](https://github.com/FaserF/ha-aldi/releases)
-  [![License](https://img.shields.io/github/license/FaserF/ha-aldi?style=for-the-badge)](LICENSE)
+[![CI](https://github.com/FaserF/ha-aldi/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-aldi/actions/workflows/ci.yml)
+[![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-aldi/latest/aldi.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-aldi/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-aldi?style=flat-square)](https://github.com/FaserF/ha-aldi/releases)
+[![License](https://img.shields.io/github/license/FaserF/ha-aldi.svg?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-aldi&category=integration)
+[![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=aldi)
+[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-aldi/)
 <!-- ha-marketplace:exclude-end -->
-</div>
 
+Home Assistant custom component to track weekly offers, upcoming deals, and preview flyers from Hofer, ALDI SÜD & ALDI NORD without web scraping.
+
+## 🧭 Quick Links
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| [📖 Docs](https://faserf.github.io/ha-aldi/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-aldi/issues) |
+| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+<!-- readme:header-end -->
+
+<!-- readme:docs-start -->
+## 📖 Documentation & Guides
+
+> Browse the interactive documentation UI at **[https://faserf.github.io/ha-aldi/](https://faserf.github.io/ha-aldi/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+
+[🛡️ Security](https://faserf.github.io/ha-aldi/security/)
+<!-- readme:docs-end -->
+
+<!-- readme:custom-start -->
 ---
 
 ## 🧭 Quick Links
@@ -101,7 +127,6 @@ It groups all sensors under a single branded device entity per country, and impl
 
 <div align="center">
 
-[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
 
 </div>
 
@@ -129,7 +154,6 @@ This integration is available via the official Home Assistant **Marketplace** (H
 4. Search for **"ALDI/Hofer Weekly Offers"**.
 5. Install and restart Home Assistant.
 
-[![Open Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=FaserF&repository=ha-aldi&category=integration)
 
 ### Manual Installation
 
@@ -145,7 +169,6 @@ This integration is available via the official Home Assistant **Marketplace** (H
 1. Navigate to **Settings > Devices & Services** in Home Assistant.
 2. Click **Add Integration** and search for **ALDI/Hofer Weekly Offers**.
 
-[![Add Integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=aldi)
 
 3. **Step 1 – Select your country / region**:
    - Choose one of the supported countries: Germany, Austria, Switzerland, Hungary, Italy, Slovenia, or United States.
@@ -183,7 +206,6 @@ The community has built dedicated cards to display Aldi discounts beautifully in
 
 A dedicated Lovelace card maintained by the community:
 
-[![Discounts Card](https://img.shields.io/badge/Lovelace-%20Discounts%20Card-brightgreen?style=for-the-badge&logo=home-assistant)](https://github.com/schblondie/discounts-card)
 
 ---
 
@@ -235,3 +257,53 @@ pytest
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+<!-- readme:custom-end -->
+
+<!-- readme:install-start -->
+<!-- ha-marketplace:exclude-start -->
+## 📦 Installation
+
+### Home Assistant Marketplace (fka HACS) (Recommended)
+
+1. Open **Home Assistant Marketplace** (or **HACS**) in Home Assistant.
+2. Search for **ha-aldi** (or add `https://github.com/FaserF/ha-aldi` as a custom repository).
+3. Download the integration and restart Home Assistant.
+4. Add the integration via **Settings → Devices & Services → Add Integration** (`aldi`).
+
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+
+<!-- ha-marketplace:exclude-end -->
+<!-- readme:install-end -->
+
+<!-- readme:support-start -->
+## ❤️ Support This Project
+
+> I maintain this project in my **free time** — bug hunting, new features, and testing on real hardware. Every donation helps keep open-source projects independent and 100% free.
+
+<div align="center">
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
+[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
+
+</div>
+
+More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+<!-- readme:support-end -->
+
+<!-- readme:footer-start -->
+## 🤖 Autonomous Agent Commands
+
+Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
+
+- `@faserf-hermes-agent review` — Request an on-demand automated code review.
+- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
+- `@faserf-hermes-agent help` — Display supported commands and capabilities.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-aldi/issues).
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
+<!-- readme:footer-end -->
