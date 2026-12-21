@@ -22,7 +22,7 @@ permissions:
   - resolve
   - autofix
   - pause
-deprecated: true
+deprecated: false
 pages:
   enabled: true
 sponsors:

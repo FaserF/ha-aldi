@@ -1,7 +1,3 @@
-> [!WARNING]
-> **DEPRECATED & CONSOLIDATED:** This integration has been merged into **[FaserF/ha-grocery-hub](https://github.com/FaserF/ha-grocery-hub)** (unified Grocery Hub & simulated digital *Bl�tterkatalog* for REWE, EDEKA/Netto, Lidl + Lidl Plus, ALDI Nord/S�d, Norma & PENNY).
-> Existing configuration entries are **automatically migrated and disabled** on startup by `grocery_hub`. Please install **Grocery Hub** instead.
-
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
@@ -40,38 +36,6 @@ Home Assistant custom component to track weekly offers, upcoming deals, and prev
 <!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
----
-
-## 🧭 Quick Links
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [✨ Features](#-features) | [🌍 Supported Countries](#-supported-countries) | [📦 Installation](#-installation) | [⚙️ Configuration](#-configuration) |
-| [🛠️ Options](#-options-flow) | [❌ Unsupported Stores](#-unsupported-stores-aldi-us--trader-joes) | [🧑‍💻 Development](#-development) | [📄 License](#-license) |
-
-### Why use this integration?
-
-Instead of brittle web scraping, this integration uses ALDI's and HOFER's official leaflet backend structures (Publitas for ALDI SÜD, iPaper/Next.js-API for ALDI NORD, AEM/Nuxt for international countries) to fetch high-fidelity weekly offers as structured data.
-
----
-
-### 🛒 Supermarket Family & Deals Hub
-
-Check out our full collection of Home Assistant supermarket integrations and the multi-store aggregator:
-
-| Repository | Description |
-| :--- | :--- |
-| 🏷️ [**Grocery Deals (ha-grocery-deals)**](https://github.com/FaserF/ha-grocery-deals) | **Smart multi-store price comparison hub (aggregates all integrations)** |
-| 🔴 [**ha-rewe**](https://github.com/FaserF/ha-rewe) | REWE weekly offers, bonus points, coupons & product filters |
-| 🟡 [**ha-edeka**](https://github.com/FaserF/ha-edeka) | EDEKA weekly offers, discounts & PAYBACK card |
-| 🔵 [**ha-lidl**](https://github.com/FaserF/ha-lidl) | Lidl Plus weekly offers, coupons & digital receipts |
-| 🔴 [**ha-norma**](https://github.com/FaserF/ha-norma) | Norma weekly store discounts & flyer offers |
-| 🔴 [**ha-penny**](https://github.com/FaserF/ha-penny) | Penny weekly store discounts, coupons & flyer offers |
-
----
-
-It groups all sensors under a single branded device entity per country, and implements advanced security rules (locks, random jitters, failure backoff) to prevent blocking and keep your connection secure.
-
 ---
 
 ## ✨ Features
@@ -121,21 +85,6 @@ It groups all sensors under a single branded device entity per country, and impl
 
 ---
 
-## ❤️ Support This Project
-
-> I maintain this integration in my **free time alongside my regular job**.
->
-> **This project is and will always remain 100% free.**
->
-> Donations are completely voluntary — but they help me stay motivated and dedicate more time to maintaining open-source tools!
-
-<div align="center">
-
-
-</div>
-
----
-
 ## 🔌 Recommended Hardware & Ecosystem Links
 
 | Device / Service | Integration Use Case | Link |
@@ -146,33 +95,10 @@ It groups all sensors under a single branded device entity per country, and impl
 ---
 
 <!-- ha-marketplace:exclude-start -->
-## 📦 Installation
-
-### Home Assistant Marketplace (fka HACS) (Recommended)
-
-This integration is available via the official Home Assistant **Marketplace** (HA 2026.11+) or as a custom repository.
-
-1. Open Marketplace in Home Assistant.
-2. Click on the three dots in the top right corner and select **Custom repositories**.
-3. Add `FaserF/ha-aldi` with category **Integration**.
-4. Search for **"ALDI/Hofer Weekly Offers"**.
-5. Install and restart Home Assistant.
-
-
-### Manual Installation
-
-1. Download the latest release zip file.
-2. Extract the `custom_components/aldi` folder into your Home Assistant's `custom_components` directory.
-3. Restart Home Assistant.
-
----
-<!-- ha-marketplace:exclude-end -->
-
 ## ⚙️ Configuration
 
 1. Navigate to **Settings > Devices & Services** in Home Assistant.
 2. Click **Add Integration** and search for **ALDI/Hofer Weekly Offers**.
-
 
 3. **Step 1 – Select your country / region**:
    - Choose one of the supported countries: Germany, Austria, Switzerland, Hungary, Italy, Slovenia, or United States.
@@ -209,7 +135,6 @@ The community has built dedicated cards to display Aldi discounts beautifully in
 ### Custom Discounts Card
 
 A dedicated Lovelace card maintained by the community:
-
 
 ---
 
@@ -257,10 +182,6 @@ pytest
 ```
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 <!-- readme:custom-end -->
 
 <!-- readme:install-start -->
@@ -291,7 +212,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 </div>
 
-More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+More sponsorship options: [https://github.com/sponsors/FaserF](https://github.com/sponsors/FaserF)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
