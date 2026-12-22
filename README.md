@@ -7,6 +7,13 @@
 
 # ALDI/Hofer Weekly Offers
 
+
+> [!WARNING]
+> **Deprecated / Superseded by [FaserF/ha-grocery-deals](https://github.com/FaserF/ha-grocery-deals) (Grocery Hub)**
+>
+> This standalone supermarket integration is being replaced by **Grocery Hub (`ha-grocery-deals`)**, which unifies all supermarket providers in one integration.
+> **All future fixes, API updates, and features are implemented exclusively in [`FaserF/ha-grocery-deals`](https://github.com/FaserF/ha-grocery-deals).**
+
 <!-- ha-marketplace:exclude-start -->
 [![CI](https://github.com/FaserF/ha-aldi/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-aldi/actions/workflows/ci.yml)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-aldi/latest/aldi.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-aldi/releases)
